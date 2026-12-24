@@ -52,6 +52,8 @@ Fix:Corrige el margen recortado al imprimir
   git push --force-with-lease   # nunca --force a secas
   ```
 
+- Si tras un `git pull` aparece `.core-ai` como modificado, faltan las reglas nuevas:
+  `git submodule update --init`. No hagas commit de ese cambio.
 - **Al integrar se borra el branch**, en el remoto (GitHub lo hace solo) y en local:
 
   ```bash
